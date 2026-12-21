@@ -81,3 +81,6 @@ function SavedReadings() {
 }
 
 export default SavedReadings;
+export function clearReadings() {
+  localStorage.removeItem(KEY);
+}

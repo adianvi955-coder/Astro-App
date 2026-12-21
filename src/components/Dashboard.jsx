@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { getSettings } from "../services/settings";
 import {
   Sparkles,
   Sun,
@@ -79,7 +80,7 @@ function Dashboard() {
         <div>
           <p className="date-text">{dateText.toUpperCase()}</p>
 
-          <h2>{greeting}, Explorer ✨</h2>
+          <h2>{greeting}, {getSettings().name || "Explorer"} ✨</h2>
 
           <p className="live-time">
             <Clock3 size={15} />

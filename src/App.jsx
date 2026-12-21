@@ -9,6 +9,7 @@ import PlanePositions from "./components/PlanePositions";
 import SavedReadings from "./components/SavedReadings"
 import Kundli from "./components/Kundli";
 import AstroChat from "./components/AstroChat";
+import Settings from "./components/Settings";
 
 import "./App.css";
 
@@ -34,6 +35,8 @@ function App() {
         return <BirthChart />;
         case "Saved Readings":
             return<SavedReadings/>;
+            case "Settings":
+  return <Settings />;
 
       case "Kundli Generator":
         return (

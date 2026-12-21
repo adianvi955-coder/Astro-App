@@ -23,3 +23,7 @@ export function deleteReading(id) {
   const remaining = getSavedReadings().filter((r) => r.id !== id);
   localStorage.setItem(KEY, JSON.stringify(remaining));
 }
+
+export function clearReadings() {
+  localStorage.removeItem(KEY);
+}
